@@ -1,0 +1,43 @@
+
+store(&VERSION) '10.0'
+store(&NAME) 'Bahadriayi Keyboard'
+store(&ID) 'bahadriayi'
+store(&LAYOUTFILE) 'bahadriayi.keyman-touch-layout'
+
+begin Unicode > use(main)
+
+group(main) using keys
+
++ [T_001] > U+E000
++ [T_002] > U+E001
++ [T_003] > U+E002
++ [T_004] > U+E003
++ [T_005] > U+E004
++ [T_006] > U+E005
++ [T_007] > U+E006
++ [T_008] > U+E007
++ [T_009] > U+E008
++ [T_010] > U+E009
++ [T_011] > U+E00A
++ [T_012] > U+E00B
++ [T_013] > U+E00C
++ [T_014] > U+E00D
++ [T_015] > U+E00E
++ [T_016] > U+E00F
++ [T_017] > U+E010
++ [T_018] > U+E011
++ [T_019] > U+E012
++ [T_020] > U+E013
++ [T_021] > U+E014
++ [T_022] > U+E015
++ [T_023] > U+E016
++ [T_024] > U+E017
++ [T_025] > U+E018
++ [T_026] > U+E019
++ [T_027] > U+E01A
++ [T_028] > U+E01B
++ [T_029] > U+E01C
++ [T_030] > U+E01D
++ [T_031] > U+E01E
++ [T_032] > U+E01F
++ [T_033] > U+E020
