@@ -1,7 +1,6 @@
 
 store(&VERSION) '10.0'
 store(&NAME) 'Bahadriayi Keyboard'
-store(&ID) 'bahadriayi'
 store(&LAYOUTFILE) 'bahadriayi.keyman-touch-layout'
 
 begin Unicode > use(main)
