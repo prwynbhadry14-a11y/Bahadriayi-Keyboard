@@ -20,8 +20,9 @@ jobs:
 
       - name: Compile
         run: |
+          kmc build bahadriayi.kmn
           mkdir -p build
-          kmc build bahadriayi.kmn -o build/bahadriayi.kmx
+          cp bahadriayi.kmx bahadriayi.js build/
           ls -l build
 
       - name: Upload
