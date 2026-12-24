@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <Info>
+    <Name>Bahadriayi Keyboard</Name>
+    <Version>1.0</Version>
+  </Info>
+  <Files>
+    <File>
+      <Name>build/bahadriayi.kmx</Name>
+    </File>
+    <File>
+      <Name>build/bahadriayi.js</Name>
+    </File>
+  </Files>
+  <Keyboards>
+    <Keyboard>
+      <Name>Bahadriayi Keyboard</Name>
+      <ID>bahadriayi</ID>
+      <Languages>
+        <Language ID="fa">Persian</Language>
+      </Languages>
+    </Keyboard>
+  </Keyboards>
+</Package>
