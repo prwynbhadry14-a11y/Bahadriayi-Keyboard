@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Package>
+<KeymanPackage>
   <Info>
     <Name>Bahadriayi Keyboard</Name>
     <Version>1.0</Version>
@@ -7,18 +7,25 @@
   <Files>
     <File>
       <Name>build/bahadriayi.kmx</Name>
+      <Description>Desktop keyboard</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileName>build/bahadriayi.kmx</FileName>
     </File>
     <File>
       <Name>build/bahadriayi.js</Name>
+      <Description>Touch keyboard</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileName>build/bahadriayi.js</FileName>
     </File>
   </Files>
   <Keyboards>
     <Keyboard>
       <Name>Bahadriayi Keyboard</Name>
       <ID>bahadriayi</ID>
+      <Version>1.0</Version>
       <Languages>
         <Language ID="fa">Persian</Language>
       </Languages>
     </Keyboard>
   </Keyboards>
-</Package>
+</KeymanPackage>
