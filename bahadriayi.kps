@@ -1,21 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
-<KeymanPackage>
+<Package>
+  <System>
+    <KeymanDeveloperVersion>17.0</KeymanDeveloperVersion>
+    <FileVersion>7.0</FileVersion>
+  </System>
+  <Options>
+    <ExecuteProgram></ExecuteProgram>
+    <MSIFileName></MSIFileName>
+    <MSIOptions></MSIOptions>
+  </Options>
+  <StartMenu>
+    <Folder></Folder>
+    <Items/>
+  </StartMenu>
   <Info>
-    <Name>Bahadriayi Keyboard</Name>
-    <Version>1.0</Version>
+    <Version URL="">1.0</Version>
+    <Name URL="">Bahadriayi Keyboard</Name>
   </Info>
   <Files>
     <File>
       <Name>build/bahadriayi.kmx</Name>
-      <Description>Desktop keyboard</Description>
+      <Description>Keyboard</Description>
       <CopyLocation>0</CopyLocation>
-      <FileName>build/bahadriayi.kmx</FileName>
+      <FileType>.kmx</FileType>
     </File>
     <File>
       <Name>build/bahadriayi.js</Name>
       <Description>Touch keyboard</Description>
       <CopyLocation>0</CopyLocation>
-      <FileName>build/bahadriayi.js</FileName>
+      <FileType>.js</FileType>
     </File>
   </Files>
   <Keyboards>
@@ -28,4 +41,5 @@
       </Languages>
     </Keyboard>
   </Keyboards>
-</KeymanPackage>
+  <Strings/>
+</Package>
