@@ -1,4 +1,4 @@
-name: Build Bahadriayi Keyboard
+name: Build Bahadriayi Keyboard Package
 
 on:
   push:
@@ -18,15 +18,18 @@ jobs:
       - name: Install Keyman Compiler
         run: npm install -g @keymanapp/kmc
 
-      - name: Compile
+      - name: Compile keyboard
         run: |
           kmc build bahadriayi.kmn
           mkdir -p build
           cp bahadriayi.kmx bahadriayi.js build/
-          ls -l build
 
-      - name: Upload
+      - name: Build package
+        run: kmc build bahadriayi.kps -o build/bahadriayi.kmp
+
+      - name: Upload package
         uses: actions/upload-artifact@v4
         with:
-          name: Bahadriayi-Build
-          path: build/
+          name: Bahadriayi-Package
+          path: build/bahadriayi.kmp
+          if-no-files-found: error
